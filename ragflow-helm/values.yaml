@@ -180,7 +180,7 @@ opensearch:
 minio:
   enabled: true
   image:
-    repository: quay.io/minio/minio
+    repository: minio/minio
     tag: latest
     pullPolicy: IfNotPresent
     pullSecrets: []
